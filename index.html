@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="ru" data-type="place" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Облака: фотостудия на Байтурсынулы в Астане, три зала</title>
+<meta name="description" content="Аренда зала в фотостудии «Облака»: Циклорама Грей и Интерьер Лайт по 10 000 ₸ в час, зал Кэрри 6 000 ₸. Улица Ахмет Байтурсынулы, 3, 2 этаж. Бронь в WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Облака: три зала от 6 000 ₸ в час">
+<meta property="og:description" content="Циклорама Грей, Интерьер Лайт и Кэрри на Байтурсынулы, 3. Посчитайте час и отправьте бронь в WhatsApp.">
+<meta property="og:image" content="https://batyrhan01.github.io/oblaka-studio/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://batyrhan01.github.io/oblaka-studio/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f3f2ef">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f3f2ef; --p-surface: #e6e4e0; --p-ink: #2a2427; --p-muted: #5b5458;
+  --p-accent: #d23f2a; --p-accent-ink: #ffffff; --p-action: #d23f2a; --p-action-ink: #ffffff;
+  --p-inv-bg: #2a2427; --p-inv-surface: #362f33; --p-inv-ink: #f3f2ef; --p-inv-muted: #a8a1a5;
+  --p-inv-accent: #d23f2a; --p-inv-accent-ink: #ffffff; --p-inv-action: #d23f2a; --p-inv-action-ink: #ffffff;
+  --font-display: "Nunito", system-ui, sans-serif;
+  --font-text: "Nunito", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<style>
+.ob { display: inline-flex; align-items: center; line-height: 1; }
+.ob svg { width: 118px; height: 34px; flex: none; }
+.halls { margin-top: 28px; row-gap: 28px; }
+.hall { display: flex; flex-direction: column; gap: 8px; color: inherit; text-decoration: none; }
+.hall .pic { aspect-ratio: 4 / 3; overflow: hidden; margin-bottom: 6px; }
+.hall .pic img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.hall:hover .pic img { transform: scale(1.03); }
+.hall p { font-size: 16px; line-height: 24px; }
+.hall__price b { font-weight: 600; }
+.develop { margin: 0; overflow: hidden; height: 100%; min-height: 600px; }
+.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: 16px; line-height: 24px; }
+.offer .rows { margin-top: 24px; }
+.inc { margin-top: 28px; }
+.inc h3 { font: 500 13px/1.4 var(--font-text); letter-spacing: .04em; text-transform: uppercase; margin-bottom: 8px; }
+.inc p { font-size: 16px; line-height: 24px; }
+.inc p + p { margin-top: 6px; }
+.locs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gutter); margin-top: 32px; }
+.locs .pic { aspect-ratio: 3 / 4; overflow: hidden; margin: 0; }
+.locs img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.locs .pic:hover img { transform: scale(1.03); }
+.kind { display: flex; flex-direction: column; gap: 12px; }
+.kind .pic { aspect-ratio: 16 / 10; overflow: hidden; }
+.kind .pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.kind .pic + * { padding-top: 12px; border-top: 1px solid var(--line); }
+.kind h3 { font: 500 20px/28px var(--font-text); }
+.kinds { margin-top: 32px; }
+.revs { margin-top: 20px; display: grid; gap: 16px; }
+.revs blockquote { margin: 0; }
+.revs blockquote p { font-size: 16px; line-height: 24px; }
+.revs footer { margin-top: 4px; color: var(--muted); font-size: 14px; }
+/* бронь: шкала дня и расчёт */
+.calc { background: var(--p-surface); padding: 28px 32px; margin-top: 20px; }
+.calc .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.calc .field { margin-bottom: 10px; }
+.calc input, .calc select { width: 100%; background: #fff; }
+.day { margin: 18px 0 8px; }
+.day__bar { position: relative; display: grid; grid-template-columns: repeat(15, 1fr); height: 44px; border-radius: 8px; overflow: hidden; }
+.day__bar i { display: block; border-right: 1px solid rgb(42 36 39 / .08); background: #fbfaf8; }
+.day__bar i.ev { background: #3b3236; border-right-color: rgb(255 255 255 / .08); }
+.day__bar i.on { background: #f08a3c; }
+.day__bar i.ev.on { background: #d23f2a; }
+.day__ticks { display: grid; grid-template-columns: repeat(15, 1fr); margin-top: 6px; font-size: 13px; color: var(--muted); }
+.day__ticks span { white-space: nowrap; }
+.sum { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 14px 0 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+.sum__val { font: 500 24px/1 var(--font-display); letter-spacing: -.02em; }
+.sum__how { font-size: 15px; color: var(--muted); }
+.book .pl-photo img { height: 100%; }
+.close-word { font: 300 clamp(72px, 15vw, 220px)/.9 var(--font-display); letter-spacing: -.04em; color: var(--p-accent); margin: 0 0 40px; }
+@media (max-width: 1023px) {
+  .develop { min-height: 0; aspect-ratio: 4 / 5; height: auto; }
+  .locs { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 639px) {
+  .calc { padding: 24px 20px; } .calc .two { grid-template-columns: 1fr; gap: 0; }
+  .day__ticks span:nth-child(even) { visibility: hidden; }
+  .ob svg { width: 100px; height: 29px; }
+}
+</style>
+</head>
+<body>
+<!-- kind: place · palette: brand (белый и серый залов #f3f2ef/#e6e4e0, графит со сливовым оттенком плаката #2a2427, красно-оранжевая надпись «Облака» #d23f2a → #f39a2b) · type: Nunito (круглые буквы как в надписи «Облака», кириллица)
+     nav-cards · footer-columns · rhythm space · buttons block · mark: свой логотип · offer tall-small · place: залы рядами · type moment: close-word «Облака»
+     moment: picture-develops (#cena); свой приём: шкала дня 09:00–24:00 в брони, после 21:00 час вдвое дороже -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">К содержанию</a>
+    <a class="nav__logo ob" href="#top" aria-label="Фотостудия Облака, наверх">
+      <svg viewBox="0 0 150 42" aria-hidden="true"><defs><linearGradient id="obg" gradientUnits="userSpaceOnUse" x1="0" x2="150" y1="0" y2="0"><stop offset="0" stop-color="#f39a2b"/><stop offset=".55" stop-color="#ea5a2b"/><stop offset="1" stop-color="#d9302a"/></linearGradient></defs><g fill="none" stroke="url(#obg)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="22" rx="13" ry="16"/><path d="M38 29 V15 Q38 6 47 6 H55"/><circle cx="47" cy="30" r="8.5"/><path d="M60 38.5 C61.5 25 63.5 21 69 21 C74.5 21 76.5 25 76.5 38.5"/><circle cx="90" cy="30" r="8"/><path d="M100.5 20 V38.5"/><path d="M107.5 8 V38.5 M107.5 30 L120 21.5 M111.5 27.5 L121.5 38.5"/><circle cx="132" cy="30" r="8"/><path d="M142.5 20 V38.5"/></g></svg>
+    </a>
+    <nav class="nav__links" aria-label="Разделы">
+      <div class="nav__item">
+        <a class="nav__link" href="#zaly">Залы <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#zaly">
+              <div class="panel"><img class="frame__img" src="img/zal-grey.webp" alt="Белая циклорама, окно и софтбокс в зале Циклорама Грей" loading="lazy"></div>
+              <span class="t-card">Циклорама Грей</span>
+              <span class="t-small muted">10 000 ₸ в час</span>
+            </a>
+            <a class="menu-card span-4" href="#zaly">
+              <div class="panel"><img class="frame__img" src="img/light-arki.webp" alt="Белые арки, кресло букле и круглый ковёр" loading="lazy"></div>
+              <span class="t-card">Интерьер Лайт</span>
+              <span class="t-small muted">10 000 ₸ в час</span>
+            </a>
+            <a class="menu-card span-4" href="#zaly">
+              <div class="panel"><img class="frame__img" src="img/kerri.webp" alt="Маленький зал с рейлом для одежды, шкафом и туалетным столиком" loading="lazy"></div>
+              <span class="t-card">Кэрри</span>
+              <span class="t-small muted">6 000 ₸ в час</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#cena">Цены</a></div>
+      <div class="nav__item"><a class="nav__link" href="#bron">Бронь</a></div>
+      <div class="nav__item"><a class="nav__link" href="#visit">Как найти</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#bron">Забронировать зал</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Меню">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <img class="hero__bg" data-phone-fill src="img/hero.webp" width="1440" height="960" alt="Зал Циклорама Грей: белая циклорама, окно, подвесные световые панели, софтбокс и складной стул" style="--ly-pos: 50% 78%" fetchpriority="high" data-source="client" data-subject="зал студии">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Фотостудия на Байтурсынулы: три зала от 6 000 ₸ в час</h1>
+        <p class="hero__lead">Циклорама Грей, Интерьер Лайт и маленький зал Кэрри. Снимать можно круглосуточно, бронь в WhatsApp.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#bron">Забронировать зал</a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="visit" style="--hm: 2" data-place="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="visit-h">Как найти студию</h2></div>
+      <div class="grid grid--top" style="margin-top:24px">
+        <div class="visit visit--card span-6">
+          <div class="visit__head"><p class="t-label muted">Байтурсынулы, район Сарайшык</p><p class="t-small" data-open-now></p></div>
+          <div class="visit__cols">
+            <div class="visit__col stack-4">
+              <address class="visit__address">Улица Ахмет Байтурсынулы, 3, 2 этаж</address>
+              <p><a class="link" href="tel:+77064001440">+7 706 400-14-40</a></p>
+              <a class="link" href="https://2gis.kz/astana/firm/70000001086849914" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+            </div>
+            <div class="visit__col">
+              <dl class="hours" data-tz="Asia/Almaty"><dt>Пн–Вс</dt><dd>09:00–21:00</dd><dt>После 21:00</dt><dd>по записи</dd></dl>
+            </div>
+          </div>
+          <ul class="visit__rows">
+            <li><span>2ГИС</span><span>4,9 из 5, 179 оценок</span></li>
+            <li><span>Второй филиал</span><span><a class="link" href="https://www.instagram.com/photostudio.sky/" target="_blank" rel="noopener">SKY в Instagram</a></span></li>
+          </ul>
+          <div class="revs">
+            <blockquote><p>В каждом зале по несколько локаций, есть постоянный и импульсный свет. Залы меньше, чем в студиях на 150 метров, зато и час дешевле. Из минусов только второй этаж.</p><footer>Улан S, 27.02.2026, пересказ отзыва</footer></blockquote>
+            <blockquote><p>Устраивала здесь гендер-пати сестре и всё организовала онлайн: администратор быстро отвечал в WhatsApp.</p><footer>Айман Karar, 23.05.2026, пересказ отзыва</footer></blockquote>
+          </div>
+        </div>
+        <figure class="pl-photo span-6 start-7" style="--pl-r: 1.3333"><img src="img/kamin.webp" width="900" height="1200" alt="Белый камин, зеркало в серебряной раме, цветы и подсвечники" loading="lazy" data-source="client" data-subject="интерьер"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="zaly" aria-labelledby="zaly-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="zaly-h">Три зала на одном этаже</h2>
+        <p>Цены из прайса студии в 2ГИС от 27 октября 2026. После 21:00 час стоит вдвое дороже.</p>
+      </div>
+      <div class="grid halls">
+        <a class="hall span-4" href="#bron">
+          <div class="pic"><img src="img/grey-okno.webp" width="900" height="1200" alt="Зал Циклорама Грей: циклорама, окно и подвесные световые панели" loading="lazy"></div>
+          <h3 class="t-card">Циклорама Грей</h3>
+          <p>Белая циклорама, окно с дневным светом, софтбокс, кресла у серых панелей.</p>
+          <p class="hall__price"><b>10 000 ₸</b> в час, после 21:00 <b>20 000 ₸</b></p>
+        </a>
+        <a class="hall span-4" href="#bron">
+          <div class="pic"><img src="img/light-arki.webp" width="900" height="1200" alt="Зал Интерьер Лайт: белые арки, кресло букле, столик и круглый ковёр" loading="lazy"></div>
+          <h3 class="t-card">Интерьер Лайт</h3>
+          <p>Белые арки, зеркало в полный рост, кресло букле и круглый ковёр.</p>
+          <p class="hall__price"><b>10 000 ₸</b> в час, после 21:00 <b>20 000 ₸</b></p>
+        </a>
+        <a class="hall span-4" href="#bron">
+          <div class="pic"><img src="img/kerri.webp" width="900" height="1600" alt="Зал Кэрри: рейл с одеждой, шкаф, камин и круглый ковёр" loading="lazy"></div>
+          <h3 class="t-card">Кэрри</h3>
+          <p>Маленький зал: рейл, шкаф, туалетный столик. Вдвоём снять вещи для магазина места хватает.</p>
+          <p class="hall__price"><b>6 000 ₸</b> в час, после 21:00 <b>12 000 ₸</b></p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cena" style="--hm: 2" aria-labelledby="cena-h">
+    <div class="wrap grid grid--top">
+      <div class="offer span-6">
+        <h2 id="cena-h">Цены и правила аренды</h2>
+        <ul class="rows">
+          <li><span class="rows__name">Кэрри<small>после 21:00 12 000 ₸</small></span><span class="rows__value">6 000 ₸ / час</span></li>
+          <li><span class="rows__name">Циклорама Грей<small>после 21:00 20 000 ₸</small></span><span class="rows__value">10 000 ₸ / час</span></li>
+          <li><span class="rows__name">Интерьер Лайт<small>после 21:00 20 000 ₸</small></span><span class="rows__value">10 000 ₸ / час</span></li>
+          <li><span class="rows__name">Бронь и продление<small>время считают целыми часами</small></span><span class="rows__value">от 1 часа</span></li>
+          <li id="prazdnik"><span class="rows__name">Гендер-пати<small><a class="link" href="https://wa.me/77064001440?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D0%B8%20%D0%B3%D0%B5%D0%BD%D0%B4%D0%B5%D1%80-%D0%BF%D0%B0%D1%82%D0%B8%20%D0%B2%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D0%B8%20%D0%9E%D0%B1%D0%BB%D0%B0%D0%BA%D0%B0.%20%D0%94%D0%B0%D1%82%D0%B0%3A%20%2C%20%D0%B3%D0%BE%D1%81%D1%82%D0%B5%D0%B9%3A%20.%20%D0%A7%D1%82%D0%BE%20%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%B8%20%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%3F" target="_blank" rel="noopener">Спросить в WhatsApp</a></small></span><span class="rows__value">по запросу</span></li>
+          <li><span class="rows__name">Подарочный сертификат<small><a class="link" href="https://wa.me/77064001440?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%20%D0%B2%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8E%20%D0%9E%D0%B1%D0%BB%D0%B0%D0%BA%D0%B0.%20%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5%20%D0%B5%D1%81%D1%82%D1%8C%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D1%8B%3F" target="_blank" rel="noopener">Заказать в WhatsApp</a></small></span><span class="rows__value">по запросу</span></li>
+          <!-- В отзыве 2025 года «от 3 часов скидки». Условий нет, поставить после ответа студии. -->
+        </ul>
+        <div class="inc">
+          <h3>Что есть в студии</h3>
+          <p>Постоянный и импульсный свет, софтбоксы, рейл для одежды, отпариватель, примерочная и столик для макияжа, кондиционер.</p>
+          <p>Что из света свободно на ваше время, скажет администратор.</p>
+        </div>
+      </div>
+      <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="img/light-divan.webp" width="900" height="1200" alt="Коричневый диван у белой стены с волной, сухоцветы и картина" loading="lazy"></figure>
+    </div>
+  </section>
+
+  
+
+  <section class="section" id="bron" style="--hm: 2" aria-labelledby="bron-h">
+    <div class="wrap grid grid--top book">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="bron-h">Расчёт часа и бронь</h2>
+          <p>Выберите зал и время, сумма пересчитается по прайсу. Кнопка откроет WhatsApp студии с готовым текстом.</p>
+        </div>
+        <form class="calc" id="wa-form" action="https://wa.me/77064001440" method="get" target="_blank">
+          <div class="field"><label for="f-hall">Зал</label><select id="f-hall" name="hall"><option value="Циклорама Грей" data-p="10000">Циклорама Грей, 10 000 ₸</option><option value="Интерьер Лайт" data-p="10000">Интерьер Лайт, 10 000 ₸</option><option value="Кэрри" data-p="6000">Кэрри, 6 000 ₸</option></select></div>
+          <div class="two">
+            <div class="field"><label for="f-date">Дата</label><input id="f-date" name="d" type="date"></div>
+            <div class="field"><label for="f-time">Начало</label><select id="f-time" name="t"></select></div>
+          </div>
+          <div class="field"><label for="f-hours">Сколько часов</label><select id="f-hours" name="h"><option value="1">1 час</option><option value="2" selected>2 часа</option><option value="3">3 часа</option><option value="4">4 часа</option><option value="5">5 часов</option><option value="6">6 часов</option></select></div>
+          <div class="day" aria-hidden="true">
+            <div class="day__bar" id="day-bar"></div>
+            <div class="day__ticks" id="day-ticks"></div>
+          </div>
+          <div class="sum" aria-live="polite"><div><p class="t-label">По прайсу</p><p class="sum__how" id="sum-how"></p></div><p class="sum__val" id="sum-val"></p></div>
+          <div class="btn-row"><button class="btn btn--primary" type="submit">Отправить в WhatsApp</button></div>
+        </form>
+      </div>
+      <figure class="pl-photo span-6 start-7" style="--pl-r: 1"><img src="img/grey-kresla.webp" width="900" height="1200" alt="Два кресла и чёрный столик у серых рифлёных панелей, рядом пальма" loading="lazy"></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <h2 id="close-h" class="close-word">Облака</h2>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <p class="footer__lede">Улица Ахмет Байтурсынулы, 3, 2 этаж, Астана. Пн–Вс 09:00–21:00, после 21:00 по записи.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Студия</h3><ul><li><a href="#zaly">Залы</a></li><li><a href="#cena">Цены</a></li><li><a href="#bron">Бронь</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Ещё</h3><ul><li><a href="#cena">Гендер-пати</a></li><li><a href="#visit">Как найти</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Связь</h3><ul><li><a href="tel:+77064001440">Позвонить</a></li><li><a href="https://wa.me/77064001440?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D0%BE%20%D0%B0%D1%80%D0%B5%D0%BD%D0%B4%D0%B5%20%D0%B7%D0%B0%D0%BB%D0%B0%20%D0%B2%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D0%B8%20%D0%9E%D0%B1%D0%BB%D0%B0%D0%BA%D0%B0." target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Instagram</h3><ul><li><a href="https://www.instagram.com/photostudio.oblaka/" target="_blank" rel="noopener">Облака</a></li><li><a href="https://www.instagram.com/photostudio.sky/" target="_blank" rel="noopener">SKY, второй филиал</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Фотостудия Облака</span>
+        <span class="credits">Фото: карточка студии в 2ГИС</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Быстрые действия">
+  <a class="btn btn--secondary" href="tel:+77064001440">Позвонить</a>
+  <a class="btn btn--primary" href="#bron">Бронь зала</a>
+</nav>
+<script>
+(function () {
+  var f = document.getElementById('wa-form');
+  var hall = f.elements.hall, time = f.elements.t, hours = f.elements.h, date = f.elements.d;
+  var START = 9, END = 24, NIGHT = 21;
+  for (var h = START; h < END; h++) {
+    var o = document.createElement('option'); o.value = h; o.textContent = (h < 10 ? '0' : '') + h + ':00';
+    if (h === 12) o.selected = true; time.appendChild(o);
+  }
+  var bar = document.getElementById('day-bar'), ticks = document.getElementById('day-ticks'), cells = [];
+  for (var k = START; k < END; k++) {
+    var c = document.createElement('i'); if (k >= NIGHT) c.className = 'ev'; bar.appendChild(c); cells.push(c);
+    var s = document.createElement('span'); s.textContent = k; ticks.appendChild(s);
+  }
+  var fmt = function (n) { return n.toLocaleString('ru-RU').replace(/ /g, ' ') + ' ₸'; };
+  var word = function (n) { return n === 1 ? 'час' : (n < 5 ? 'часа' : 'часов'); };
+  function calc() {
+    var p = +hall.selectedOptions[0].dataset.p, t = +time.value, n = +hours.value, day = 0, ev = 0;
+    for (var i = 0; i < n; i++) { var hh = t + i; if (hh >= NIGHT) ev++; else day++; }
+    cells.forEach(function (c, i) { var hh = START + i; c.classList.toggle('on', hh >= t && hh < t + n); });
+    var total = day * p + ev * p * 2, how = [];
+    if (day) how.push(day + ' ' + word(day) + ' по ' + fmt(p));
+    if (ev) how.push(ev + ' ' + word(ev) + ' после 21:00 по ' + fmt(p * 2));
+    if (t + n > END) how.push('после полуночи цену уточнит администратор');
+    document.getElementById('sum-val').textContent = fmt(total);
+    document.getElementById('sum-how').textContent = how.join(', ');
+    return { total: total, t: t, n: n };
+  }
+  [hall, time, hours].forEach(function (el) { el.addEventListener('change', calc); });
+  calc();
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var r = calc(), lines = ['Здравствуйте! Хочу забронировать зал в студии Облака.', 'Зал: ' + hall.value];
+    if (date.value) { var d = date.value.split('-'); lines.push('Дата: ' + d[2] + '.' + d[1] + '.' + d[0]); }
+    lines.push('Начало: ' + time.selectedOptions[0].textContent);
+    lines.push('Часов: ' + r.n);
+    lines.push('По прайсу на сайте: ' + fmt(r.total));
+    window.open('https://wa.me/77064001440?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+  });
+})();
+</script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
