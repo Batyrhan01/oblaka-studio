@@ -92,11 +92,31 @@
 .sum__val { font: 500 24px/1 var(--font-display); letter-spacing: -.02em; }
 .sum__how { font-size: 15px; color: var(--muted); }
 .book .pl-photo img { height: 100%; }
-.close-word { font: 300 clamp(72px, 15vw, 220px)/.9 var(--font-display); letter-spacing: -.04em; color: var(--p-accent); margin: 0 0 40px; }
+.close-word { font: 300 clamp(72px, 15vw, 220px)/.9 var(--font-display); letter-spacing: -.04em; color: var(--p-accent); margin: 0; }
+footer.closing.g2 > .wrap > .closing__links { align-self: end; }
 @media (max-width: 1023px) {
   .develop { min-height: 0; aspect-ratio: 4 / 5; height: auto; }
   .locs { grid-template-columns: 1fr 1fr; }
 }
+.cf { display: flex; flex-direction: column; align-items: center; --cf-card: clamp(150px, 21vw, 300px); }
+.cf__stage { position: relative; width: 100vw; margin-inline: calc(50% - 50vw); }
+.cf__frame { overflow: hidden; padding: 56px 0 64px; margin-block: -24px; outline: none; cursor: grab; touch-action: pan-y; perspective: calc(var(--cf-card) * 3); }
+.cf__frame:active { cursor: grabbing; }
+.cf__frame:focus-visible { box-shadow: inset 0 0 0 2px var(--p-ink); }
+.cf__track { position: relative; height: var(--cf-card); transform-style: preserve-3d; user-select: none; }
+.cf__card { position: absolute; left: 50%; top: 0; width: var(--cf-card); aspect-ratio: 1; overflow: hidden; border-radius: 16px; background: var(--p-surface); box-shadow: 0 12px 24px rgb(42 36 39 / .16); will-change: transform; transform: translateX(-50%); }
+.cf__card img { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.cf__nav { position: absolute; top: 50%; z-index: 200; width: 44px; height: 44px; display: grid; place-items: center; transform: translateY(-50%); border: 0; border-radius: 50%; background: rgb(255 255 255 / .8); color: var(--p-ink); cursor: pointer; box-shadow: 0 2px 8px rgb(42 36 39 / .12); transition: background .2s, transform .15s; }
+.cf__nav:hover { background: #fff; } .cf__nav:active { transform: translateY(-50%) scale(.94); }
+.cf__nav svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cf__nav--prev { left: max(16px, calc(50vw - 600px)); } .cf__nav--next { right: max(16px, calc(50vw - 600px)); }
+.cf__cap { display: flex; flex-direction: column; align-items: center; text-align: center; margin-top: 8px; }
+.cf__title { font: 500 22px/28px var(--font-display); letter-spacing: -.01em; color: var(--p-ink); }
+.cf__sub { margin-top: 4px; font-size: 15px; color: var(--p-muted); }
+.cf__meta { width: min(100%, 280px); margin: 24px 0 0; font-size: 15px; }
+.cf__meta div { display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; border-top: 1px solid var(--line); }
+.cf__meta dt { color: var(--p-muted); } .cf__meta dd { margin: 0; font-weight: 600; color: var(--p-ink); }
+@media (max-width: 639px) { .cf { --cf-card: 58vw; } .cf__nav { display: none; } }
 @media (max-width: 639px) {
   .calc { padding: 24px 20px; } .calc .two { grid-template-columns: 1fr; gap: 0; }
   .day__ticks span:nth-child(even) { visibility: hidden; }
@@ -273,10 +293,42 @@
   </section>
 </main>
 
-<footer class="footer closing" id="contact" aria-labelledby="close-h">
+<footer class="footer closing g2 g2m" id="contact" aria-labelledby="close-h">
   <div class="wrap">
-    <h2 id="close-h" class="close-word">Облака</h2>
+    <div class="closing__cta">
+    <div class="section-head"><h2 id="close-h">Залы по кадрам</h2><p>Листайте мышкой, пальцем или стрелками. Кадры из карточки студии в 2ГИС.</p></div>
+    <div class="cf" role="region" aria-roledescription="carousel" aria-label="Залы студии Облака по кадрам">
+      <div class="cf__stage">
+        <div class="cf__frame" tabindex="0" aria-label="Листайте стрелками или перетаскивайте">
+          <div class="cf__track">
+            <div class="cf__card" data-title="Циклорама у окна" data-hall="Циклорама Грей" data-day="10 000 ₸" data-night="20 000 ₸"><img src="img/cf/grey-okno.webp" width="560" height="560" alt="Белая циклорама, окно, подвесные световые панели" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-title="Циклорама и софтбоксы" data-hall="Циклорама Грей" data-day="10 000 ₸" data-night="20 000 ₸"><img src="img/cf/grey-softboks.webp" width="560" height="560" alt="Циклорама, два софтбокса и складной стул" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-title="Серая циклорама" data-hall="Циклорама Грей" data-day="10 000 ₸" data-night="20 000 ₸"><img src="img/cf/grey-ciklorama.webp" width="560" height="560" alt="Серая циклорама, софтбокс на стойке, рифлёные панели" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-title="Кресло у рифлёных панелей" data-hall="Циклорама Грей" data-day="10 000 ₸" data-night="20 000 ₸"><img src="img/cf/grey-kreslo.webp" width="560" height="560" alt="Серое кресло на деревянных ножках у рифлёных панелей" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-title="Два кресла и пальма" data-hall="Циклорама Грей" data-day="10 000 ₸" data-night="20 000 ₸"><img src="img/cf/grey-kresla.webp" width="560" height="560" alt="Два кресла, чёрный столик и пальма у серых панелей" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-title="Белые арки" data-hall="Интерьер Лайт" data-day="10 000 ₸" data-night="20 000 ₸"><img src="img/cf/light-arki.webp" width="560" height="560" alt="Белые арки, кресло букле, круглый столик и ковёр" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-title="Зеркало-арка и ветки" data-hall="Интерьер Лайт" data-day="10 000 ₸" data-night="20 000 ₸"><img src="img/cf/light-zerkalo.webp" width="560" height="560" alt="Зеркало-арка, ветки с белыми цветами, тюльпаны на столике" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-title="Диван у волнистой стены" data-hall="Интерьер Лайт" data-day="10 000 ₸" data-night="20 000 ₸"><img src="img/cf/light-divan.webp" width="560" height="560" alt="Коричневый диван у белой волнистой стены" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-title="Столик с круглым зеркалом" data-hall="Интерьер Лайт" data-day="10 000 ₸" data-night="20 000 ₸"><img src="img/cf/light-stolik.webp" width="560" height="560" alt="Белый туалетный столик, круглое зеркало, золотая вешалка" draggable="false" loading="lazy"></div>
+            <div class="cf__card" data-title="Рейл, шкаф и камин" data-hall="Кэрри" data-day="6 000 ₸" data-night="12 000 ₸"><img src="img/cf/kerri.webp" width="560" height="560" alt="Зал Кэрри: рейл с одеждой, белый шкаф, камин и ковёр" draggable="false" loading="lazy"></div>
+          </div>
+        </div>
+        <button class="cf__nav cf__nav--prev" type="button" aria-label="Предыдущий кадр"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button class="cf__nav cf__nav--next" type="button" aria-label="Следующий кадр"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <div class="cf__cap" aria-live="polite">
+        <p class="cf__title" id="cf-title">Циклорама у окна</p>
+        <p class="cf__sub" id="cf-hall">Циклорама Грей</p>
+        <dl class="cf__meta">
+          <div><dt>Зал</dt><dd id="cf-zal">Циклорама Грей</dd></div>
+          <div><dt>Аренда</dt><dd id="cf-day">10 000 ₸ / час</dd></div>
+          <div><dt>После 21:00</dt><dd id="cf-night">20 000 ₸ / час</dd></div>
+        </dl>
+      </div>
+    </div>
+    </div>
     <div class="closing__links">
+      <p class="close-word" aria-hidden="true">Облака</p>
       <div class="grid">
         <div class="span-4 stack-4">
           <p class="footer__lede">Улица Ахмет Байтурсынулы, 3, 2 этаж, Астана. Пн–Вс 09:00–21:00, после 21:00 по записи.</p>
@@ -297,6 +349,71 @@
   <a class="btn btn--secondary" href="tel:+77064001440">Позвонить</a>
   <a class="btn btn--primary" href="#bron">Бронь зала</a>
 </nav>
+<script>
+(function () {
+  var root = document.querySelector('.cf'); if (!root) return;
+  var frame = root.querySelector('.cf__frame'), cards = [].slice.call(root.querySelectorAll('.cf__card'));
+  var count = cards.length, ROT = 44, DEPTH = .6, FALL = .56, FADE = .1, GAP = .05;
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var pos = 0, target = 0, width = 0, raf = null, drag = null, shown = -1;
+  var $ = function (id) { return document.getElementById(id); };
+  function caption() {
+    var i = ((Math.round(pos) % count) + count) % count; if (i === shown) return; shown = i;
+    var d = cards[i].dataset;
+    $('cf-title').textContent = d.title; $('cf-hall').textContent = d.hall; $('cf-zal').textContent = d.hall;
+    $('cf-day').textContent = d.day + ' / час'; $('cf-night').textContent = d.night + ' / час';
+  }
+  function paint() {
+    if (!width) return; var pitch = width * (1 + GAP);
+    cards.forEach(function (card, i) {
+      var off = ((i - pos) % count + count) % count; if (off > count / 2) off -= count;
+      var d = Math.abs(off), ramp = Math.pow(d, FALL), tilt = Math.min(ROT * ramp, 82) * Math.sign(off);
+      card.style.transform = 'translateX(calc(-50% + ' + off * pitch + 'px)) translateZ(' + (-DEPTH * width * ramp) + 'px) rotateY(' + (-tilt) + 'deg)';
+      var edge = Math.min(1, Math.max(0, count / 2 - d));
+      card.style.opacity = String(Math.max(0, 1 - FADE * d) * edge);
+      card.style.zIndex = String(100 - Math.round(d));
+      card.setAttribute('aria-hidden', String(Math.round(d) !== 0));
+    });
+    caption();
+  }
+  function settle(t) {
+    if (raf) cancelAnimationFrame(raf); target = t;
+    if (still) { pos = t; paint(); return; }
+    (function step() {
+      var r = target - pos;
+      if (Math.abs(r) < .0004) { pos = target; paint(); raf = null; return; }
+      pos += r * .16; paint(); raf = requestAnimationFrame(step);
+    })();
+  }
+  function nudge(by) { settle(Math.round(target) + by); }
+  root.querySelector('.cf__nav--prev').addEventListener('click', function () { nudge(-1); });
+  root.querySelector('.cf__nav--next').addEventListener('click', function () { nudge(1); });
+  frame.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); nudge(-1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); nudge(1); }
+  });
+  frame.addEventListener('pointerdown', function (e) {
+    if (raf) { cancelAnimationFrame(raf); raf = null; }
+    frame.setPointerCapture(e.pointerId); target = pos;
+    drag = { id: e.pointerId, x: e.clientX, pos: pos, v: 0, t: performance.now() };
+  });
+  frame.addEventListener('pointermove', function (e) {
+    if (!drag || drag.id !== e.pointerId) return;
+    var pitch = width * (1 + GAP); if (!pitch) return;
+    var now = performance.now(), prev = pos;
+    pos = drag.pos - (e.clientX - drag.x) / pitch;
+    drag.v = (pos - prev) / Math.max(now - drag.t, 1) * 1000; drag.t = now; paint();
+  });
+  function end(e) {
+    if (!drag || drag.id !== e.pointerId) return;
+    var carried = Math.max(-2, Math.min(2, drag.v * .18)); drag = null;
+    settle(Math.round(pos + carried));
+  }
+  frame.addEventListener('pointerup', end); frame.addEventListener('pointercancel', end);
+  function measure() { width = cards[0].offsetWidth; paint(); }
+  measure(); new ResizeObserver(measure).observe(frame);
+})();
+</script>
 <script>
 (function () {
   var f = document.getElementById('wa-form');
